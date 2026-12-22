@@ -1,0 +1,5 @@
+# LenaOS Team showcase
+
+Live at https://hipparchus2000.github.io/ — LenaOS, LenaOS-Rattle, F64 and Apps, most playable in the browser.
+
+Source of truth for the page is `showcase/index.html` in the apps repo; this repo serves it at the pretty address.
