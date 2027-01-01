@@ -33,15 +33,15 @@ Description: LenaBase - own-Rust SQL/KV/document database CLI
  whole database held in memory, see honest limits in /usr/share/doc/lenabase.
 
 Package: lenabrowser
-Version: 0.1.0-alpha.2
+Version: 0.1.0-alpha.3
 Architecture: amd64
 Maintainer: LenaOS Team
 Depends: libssl3, libc6
-Filename: pool/main/l/lenabrowser/lenabrowser_0.1.0-alpha.2_amd64.deb
-Size: 4571166
-MD5sum: 4196f8c02559d90e6dd672b650efea9d
-SHA1: 84ce27e3adf167dcb4e79475692dd1d73df54459
-SHA256: 62fc29627995846c63c5c8c2a8a101d7c8c5d8f4e63adb25170c209159e5b865
+Filename: pool/main/l/lenabrowser/lenabrowser_0.1.0-alpha.3_amd64.deb
+Size: 4600582
+MD5sum: 4f0bcc82ebc024907fecac31ed00b082
+SHA1: 5d3cb906a509f5f05731142316494bd0580e3ca4
+SHA256: 74bbce069fad9d4c010c99c41552a58e99bd447b98732873dc23d3bddb77b589
 Section: web
 Priority: optional
 Description: LenaBrowser alpha - LenaOS own browser engine on Linux
