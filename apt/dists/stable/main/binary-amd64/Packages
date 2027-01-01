@@ -21,10 +21,10 @@ Version: 0.1.0-rc.1
 Architecture: amd64
 Maintainer: LenaOS Team <hipparchus2000@gmail.com>
 Filename: pool/main/l/lenabase/lenabase_0.1.0-rc.1_amd64.deb
-Size: 954852
-MD5sum: a10cdad01b87696f7cba56557a30099f
-SHA1: df0d5ca4aa3452a935e7d28c68a12601e7527ca1
-SHA256: 7cc7f0cd795cd47f0e8f1936f12c5ba79d7cf84e00e6d9685eef4d758d88d146
+Size: 954808
+MD5sum: bd63f3cc4c9226bbce3669c44e15d720
+SHA1: fd1cc82a4df2a6608f0dbae16e5809646d33d8e3
+SHA256: c5c7dad50c346338313f4bdb22d87d1c83a0ad960c96b081c53be8b9f3a94ef5
 Section: database
 Priority: optional
 Homepage: https://hipparchus2000.github.io/
