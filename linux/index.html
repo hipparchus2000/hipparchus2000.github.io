@@ -34,8 +34,8 @@ every time you run <code>apt upgrade</code>. Debian, Ubuntu and derivatives.</p>
 <h2>1. Add the repository (once)</h2>
 <p>Copy and paste these three commands:</p>
 <pre>sudo install -d -m 0755 /usr/share/keyrings
-curl -fsSL https://hipparchus2000.github.io/apt/lenaos-archive-keyring.gpg \
-  | sudo tee /usr/share/keyrings/lenaos-archive-keyring.gpg &gt; /dev/null
+curl -fsSL https://hipparchus2000.github.io/apt/lenaos-archive-keyring.asc \
+  | sudo gpg --dearmor -o /usr/share/keyrings/lenaos-archive-keyring.gpg
 echo "deb [signed-by=/usr/share/keyrings/lenaos-archive-keyring.gpg] https://hipparchus2000.github.io/apt stable main" \
   | sudo tee /etc/apt/sources.list.d/lenaos.list</pre>
 <p class="note">The repository is signed. apt verifies every package against
