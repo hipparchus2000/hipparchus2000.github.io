@@ -1,24 +1,24 @@
 Architectures: all amd64
 Codename: stable
 Components: main
-Date: Fri, 01 Jan 2027 13:10:10 +0000
+Date: Fri, 01 Jan 2027 13:46:30 +0000
 Description: LenaOS Team Linux packages
 Label: LenaOS
 Origin: LenaOS Team
 Suite: stable
 MD5Sum:
- eeda3cf6f1315c75430cddf2e6cc995a              185 Release
- bf5fb9fc7f324792d5f49797b77428d4             1421 main/binary-all/Packages
- c9866fdda3d0e5629ac4fc7f4404dddc             2695 main/binary-amd64/Packages
+ 35467fb6561ef420648747ad2a21e0b2              185 Release
+ 1ec673f8841ed132a29148050fb3cc49             1421 main/binary-all/Packages
+ 20b4690537ee7e587ef0af25e45208ec             2695 main/binary-amd64/Packages
 SHA1:
- cf61fb9d5d58265991821b63ddc7a988251e06e7              185 Release
- 66d437a1670926734a2bdefbda9ae51b48b32cc5             1421 main/binary-all/Packages
- 91b22c850414a9cf19c2efbb74513a10a022a1b3             2695 main/binary-amd64/Packages
+ 05c050bf178acf351b10fc3f8398c818d34159e8              185 Release
+ a9babcb2efe5110abfe46053d91b29ecf9acf800             1421 main/binary-all/Packages
+ e692d7072cc7f7d363918650ed72211013fd80a4             2695 main/binary-amd64/Packages
 SHA256:
- 86d5472b2dfecd2823c0de743d1ee04f1c953b1c665a76683d7400a442d3f53a              185 Release
- 1d48497c419484b67193506b7ca0fa6267d59b2467bb73865aa37e3e5edbf5c0             1421 main/binary-all/Packages
- 17be29e650a53a786882d714acdb41cc254dd18b538e3207290ff6dc18c36977             2695 main/binary-amd64/Packages
+ 78760825994952a1b6b9767fe0452aa10b589c51d52cc462171093d1c92ab3eb              185 Release
+ 3c1d3c7c08333b02554f60edee17b7f67b60f67aaae2e0a482d8e9cb4e998bf7             1421 main/binary-all/Packages
+ dd66be9bdc7f2d2606c5c13567977cc61131c39b4a19c5dc88f6dc46a28ca68a             2695 main/binary-amd64/Packages
 SHA512:
- d6ac0a1cfee8201a8f4a038fb14d82821c9aff88ca50fbcfb5a280a0e3b8ffc5e8282b38de6f65b5062dff9929f730fefe079c6be4c94d49127b92b1caadefb7              185 Release
- 0042f5b40782af34d7837f46914b9216e7684bcadbf9abfce5a4661626a600f6165c18cd5580e4a3e068f6bc40ef33ffb22a02773afc0e664912e402ba2fe81d             1421 main/binary-all/Packages
- 5a2f9f3bcca5008400a5cae7716f8c5d086a915476b4bd59f9384b23a334297cf6abd8a224cf859934f8415767b97f7748b561a29e853ff071e7adfdea7fae34             2695 main/binary-amd64/Packages
+ bc0242804b4da3743508451ee65c5d48eb624a2c989a128176a8604eefd28bbd58f2637fa2fc1ace53c67e61265aadfe26cf76905305abc2ef4519d561b1d3e1              185 Release
+ 71e9565877e40420dc92ece352d44e2fc045aaf27d486b822a9f45796fbe5a71da7fd46451e077b0cf3b13afe0af8f12ea1af02e4f9c403cd77bd519b7e9bf30             1421 main/binary-all/Packages
+ 64cf83df1d9d57cee30aa6ddd073a4cc1282ee74396daaba0ddb378d82119e924b037b8f383753dff90f2eb0f8c16e2562f186770f7be221b6cc572dbe5c14bc             2695 main/binary-amd64/Packages

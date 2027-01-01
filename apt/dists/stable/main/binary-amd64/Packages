@@ -21,10 +21,10 @@ Version: 0.1.0-rc.1
 Architecture: amd64
 Maintainer: LenaOS Team <hipparchus2000@gmail.com>
 Filename: pool/main/l/lenabase/lenabase_0.1.0-rc.1_amd64.deb
-Size: 954808
-MD5sum: bd63f3cc4c9226bbce3669c44e15d720
-SHA1: fd1cc82a4df2a6608f0dbae16e5809646d33d8e3
-SHA256: c5c7dad50c346338313f4bdb22d87d1c83a0ad960c96b081c53be8b9f3a94ef5
+Size: 954838
+MD5sum: 5ae119b55de7c078d5d6949eed692489
+SHA1: 3b0c6b80e2742d8edc36f4a76a65fbc851beee5d
+SHA256: e3394f4957e8c722a3cf063e2d1044cb7636ac64497a210ff063ee1604a4003f
 Section: database
 Priority: optional
 Homepage: https://hipparchus2000.github.io/
@@ -50,19 +50,19 @@ Description: LenaBrowser alpha - LenaOS own browser engine on Linux
  The user chooses whether it is their default browser.
 
 Package: lenaoffice
-Version: 1.02-1
+Version: 1.05-1
 Architecture: all
 Maintainer: LenaOS Team <hipparchus2000@gmail.com>
-Installed-Size: 1993
+Installed-Size: 2204
 Depends: xdg-utils
-Filename: pool/main/l/lenaoffice/lenaoffice_1.02-1_all.deb
-Size: 350032
-MD5sum: d705b3a702bc62fadf63c73f92199d07
-SHA1: bbb655dcaebbff35a6848460120886a2f87b1396
-SHA256: c7c89a1a62e760855980aed4aefe323db0fa2de0d5ebf9ed08a98f1df7a41521
+Filename: pool/main/l/lenaoffice/lenaoffice_1.05-1_all.deb
+Size: 362984
+MD5sum: 21ba126980f15b91ce212a67a30eefa2
+SHA1: c756c3dac941739c6b02b3f0271a5911f8020a98
+SHA256: abf76214bcd28f5c67ea98a4d573f0a7c77cd6943e0d258f6d3352b6aa5d1974
 Section: office
 Priority: optional
-Description: LenaOffice office suite beta (v1.02)
+Description: LenaOffice office suite beta (v1.05)
  LenaWord, LenaSheet, LenaSlides, LenaDraw, LenaBase, LenaMath and
  LenaCalc as local single-file web apps. They run in your browser,
  work offline, and keep files on your own machine. ODF by default,
