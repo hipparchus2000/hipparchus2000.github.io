@@ -1,13 +1,13 @@
 Package: docrag
-Version: 1.01-rc1
+Version: 1.01-rc2
 Architecture: all
 Maintainer: LenaOS Team
 Depends: python3 (>= 3.11)
-Filename: pool/main/d/docrag/docrag_1.01-rc1_all.deb
-Size: 23038
-MD5sum: a62a939760106439cfbfe5473b22d198
-SHA1: ed5767bff245dadb2480f3154020a3ca5adc1911
-SHA256: 4fe5aa1b94322394897361c97bf456576085145d92b8bbdb8e58c7fd2dcc2d73
+Filename: pool/main/d/docrag/docrag_1.01-rc2_all.deb
+Size: 88922
+MD5sum: ece120beb6487e023fc6e4a23852eb99
+SHA1: 81e7e2fde6117be7214c77464103a8215a3053a3
+SHA256: 2f479cc468bf5570cdc9fad72a476b8db7a098a0f760262174560f38f4a15962
 Section: utils
 Priority: optional
 Description: DocRAG - private local document Q&A with citations
