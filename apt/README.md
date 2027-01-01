@@ -7,7 +7,7 @@ https://hipparchus2000.github.io/linux/
 sudo install -d -m 0755 /usr/share/keyrings
 curl -fsSL https://hipparchus2000.github.io/apt/lenaos-archive-keyring.asc \
   | sudo gpg --dearmor -o /usr/share/keyrings/lenaos-archive-keyring.gpg
-echo "deb [signed-by=/usr/share/keyrings/lenaos-archive-keyring.gpg] https://hipparchus2000.github.io/apt stable main" \
+echo "deb [arch=amd64 signed-by=/usr/share/keyrings/lenaos-archive-keyring.gpg] https://hipparchus2000.github.io/apt stable main" \
   | sudo tee /etc/apt/sources.list.d/lenaos.list
 sudo apt update
 sudo apt install lenaoffice docrag lenabase lenabrowser

@@ -4,31 +4,31 @@ Hash: SHA512
 Architectures: all amd64
 Codename: stable
 Components: main
-Date: Fri, 01 Jan 2027 15:41:51 +0000
+Date: Fri, 01 Jan 2027 15:46:35 +0000
 Description: LenaOS Team Linux packages
 Label: LenaOS
 Origin: LenaOS Team
 Suite: stable
 MD5Sum:
- e7b0752129f4c286ad386fca4de0efa1              185 Release
+ 05c8516229c53fc1484657e832b8542e              185 Release
  1ec673f8841ed132a29148050fb3cc49             1421 main/binary-all/Packages
  f8833f9ebd8fc34082c4cef6e9a0b820             2695 main/binary-amd64/Packages
 SHA1:
- fcf1db36be80e774d8122643a96fc9d7a050f118              185 Release
+ bd6bf25d0d54819dd9ed33264c2492d594b6dc95              185 Release
  a9babcb2efe5110abfe46053d91b29ecf9acf800             1421 main/binary-all/Packages
  ac064167be3f706be920fc09a92c891bb80018f8             2695 main/binary-amd64/Packages
 SHA256:
- 4e6e22f6f7bba0164ac777a091a01cea070f17c33d550796293a8b4946c195cf              185 Release
+ 223b7a523bd289e0e94a38e40e22bb3a48c42b895733970cacbdaf0f9986588e              185 Release
  3c1d3c7c08333b02554f60edee17b7f67b60f67aaae2e0a482d8e9cb4e998bf7             1421 main/binary-all/Packages
  a5bcdb5ec909d5564db6745c430664f2010a8ca278e58a6faad264f5dfb2e3db             2695 main/binary-amd64/Packages
 SHA512:
- 239020b6cd54d40578ff0a42f04522409c6124fb469a4b4b7ccb9b7a07cf068cfe0962545652aeb7e477c3bf41266f19e0c4f175a7e651bd6bbbba79dfa03cd6              185 Release
+ c739e79ebf5695b1c103ac94f9b34866f0f935a543a7d89d27755bfa538564acd0d95e1b12fdd5535ab3df2df3e67667a280f56bf299f95ad247ee5a14f25d96              185 Release
  71e9565877e40420dc92ece352d44e2fc045aaf27d486b822a9f45796fbe5a71da7fd46451e077b0cf3b13afe0af8f12ea1af02e4f9c403cd77bd519b7e9bf30             1421 main/binary-all/Packages
  2c53e94e4ce22c2f85039190e52b4b9b1fb4fc02d6b39f938b9e1d0c56cd15e02f6a4f6fe555dc84c9999e8d122b40d737df23edad300770380077beceb0b4f6             2695 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSubpojwXZbo10jxD4XGeshBjaFIQUCazfJPwAKCRAXGeshBjaF
-IXsJAQDuUENIAAt2aIQywfpnzTQD4Uts/ks83dxrf1XMPx/ZRgEA0op26vJ3v9w8
-B6zolfXxlOZ/4s9qgYnD+WUmJ/z1twI=
-=UGRt
+iHUEARYKAB0WIQSubpojwXZbo10jxD4XGeshBjaFIQUCazfKWwAKCRAXGeshBjaF
+IcMrAQCV1L98kUrNhQu1OSouytBgCE5dfZUNM3VGcfL9nvSYAAD/aEDwR1J4wxZL
+MOPURLCEc7wWVER7Ln+Fq3t9EX2kAAc=
+=v6Bg
 -----END PGP SIGNATURE-----
