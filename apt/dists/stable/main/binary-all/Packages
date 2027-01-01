@@ -1,13 +1,13 @@
 Package: docrag
-Version: 1.01-rc2
+Version: 1.01-rc4
 Architecture: all
 Maintainer: LenaOS Team
 Depends: python3 (>= 3.11)
-Filename: pool/main/d/docrag/docrag_1.01-rc2_all.deb
-Size: 88922
-MD5sum: ece120beb6487e023fc6e4a23852eb99
-SHA1: 81e7e2fde6117be7214c77464103a8215a3053a3
-SHA256: 2f479cc468bf5570cdc9fad72a476b8db7a098a0f760262174560f38f4a15962
+Filename: pool/main/d/docrag/docrag_1.01-rc4_all.deb
+Size: 89762
+MD5sum: 45427f4b92c6f48ed678002d20cc6c80
+SHA1: 3834123381bb9108e7f8b9a2dea78a99377719df
+SHA256: 75119f306432789c1934de072912345274a6e090939c8ff15bcfde6261ff6ac4
 Section: utils
 Priority: optional
 Description: DocRAG - private local document Q&A with citations
@@ -17,21 +17,21 @@ Description: DocRAG - private local document Q&A with citations
  Run 'docrag setup' after install for first-run model guidance.
 
 Package: lenaoffice
-Version: 1.06-1
+Version: 1.06-2
 Architecture: all
 Maintainer: LenaOS Team <hipparchus2000@gmail.com>
-Installed-Size: 2219
+Installed-Size: 2222
 Depends: xdg-utils
-Filename: pool/main/l/lenaoffice/lenaoffice_1.06-1_all.deb
-Size: 366064
-MD5sum: 65ee704ba150105283d449da980a0b6f
-SHA1: 4619832abf0b7805ee6d19bddeb042b8878e71ea
-SHA256: f220610aa19ba0cba70db52c2b6b4a7d77330b1e7c5afcea1f1948a5de27f069
+Filename: pool/main/l/lenaoffice/lenaoffice_1.06-2_all.deb
+Size: 366842
+MD5sum: 3d47b8c8178ba12c0790ac7ee9e90201
+SHA1: 6feda541fa6015abe7b018afb499ea85d63cde1c
+SHA256: 58a933253df9b5fd551ba8ab5a4c7abab066e3802e39e53784dfa30c33ef651d
 Section: office
 Priority: optional
 Description: LenaOffice office suite beta (v1.06)
  LenaWord, LenaSheet, LenaSlides, LenaDraw, LenaBase, LenaMath and
  LenaCalc as local single-file web apps. They run in your browser,
  work offline, and keep files on your own machine. ODF by default,
- OOXML supported. Installed as an Office group in the app menu.
+ OOXML supported. Installed in a LenaOffice folder in the app menu.
 
