@@ -4,31 +4,31 @@ Hash: SHA512
 Architectures: all amd64
 Codename: stable
 Components: main
-Date: Fri, 01 Jan 2027 15:46:35 +0000
+Date: Fri, 01 Jan 2027 15:47:05 +0000
 Description: LenaOS Team Linux packages
 Label: LenaOS
 Origin: LenaOS Team
 Suite: stable
 MD5Sum:
- 05c8516229c53fc1484657e832b8542e              185 Release
- 1ec673f8841ed132a29148050fb3cc49             1421 main/binary-all/Packages
- f8833f9ebd8fc34082c4cef6e9a0b820             2695 main/binary-amd64/Packages
+ 17664e137c5afec116e146e7f3eecbf9              185 Release
+ 906034d21635898ac45e8c8344071883             1421 main/binary-all/Packages
+ f32ec559d86bae9a99ff2381ed8fa221             2695 main/binary-amd64/Packages
 SHA1:
- bd6bf25d0d54819dd9ed33264c2492d594b6dc95              185 Release
- a9babcb2efe5110abfe46053d91b29ecf9acf800             1421 main/binary-all/Packages
- ac064167be3f706be920fc09a92c891bb80018f8             2695 main/binary-amd64/Packages
+ 6862c77abcad281eb46a88ccdade1539b0ba00c5              185 Release
+ c7bf04dac1a20d26fc99fbb02618f22ded6acc25             1421 main/binary-all/Packages
+ 28129a78eef299df676b73280046db4918d1be5e             2695 main/binary-amd64/Packages
 SHA256:
- 223b7a523bd289e0e94a38e40e22bb3a48c42b895733970cacbdaf0f9986588e              185 Release
- 3c1d3c7c08333b02554f60edee17b7f67b60f67aaae2e0a482d8e9cb4e998bf7             1421 main/binary-all/Packages
- a5bcdb5ec909d5564db6745c430664f2010a8ca278e58a6faad264f5dfb2e3db             2695 main/binary-amd64/Packages
+ 41b80756d7753ce8782ae0b7c4430f70a5a6ff7590a219f7746def566ae157da              185 Release
+ b30bb2231b61533be805d1b64cce96722a391756f171c8bdeddcebb722e5e2d2             1421 main/binary-all/Packages
+ 30900893d2611581cf645648c9cf3272550758461180e14996a00ea9423f5de5             2695 main/binary-amd64/Packages
 SHA512:
- c739e79ebf5695b1c103ac94f9b34866f0f935a543a7d89d27755bfa538564acd0d95e1b12fdd5535ab3df2df3e67667a280f56bf299f95ad247ee5a14f25d96              185 Release
- 71e9565877e40420dc92ece352d44e2fc045aaf27d486b822a9f45796fbe5a71da7fd46451e077b0cf3b13afe0af8f12ea1af02e4f9c403cd77bd519b7e9bf30             1421 main/binary-all/Packages
- 2c53e94e4ce22c2f85039190e52b4b9b1fb4fc02d6b39f938b9e1d0c56cd15e02f6a4f6fe555dc84c9999e8d122b40d737df23edad300770380077beceb0b4f6             2695 main/binary-amd64/Packages
+ aff80565cfa26ed04f3c7e6526fa0a56edf9a51f3a92d5f5d71107913b2b19f12771a06935e0413ad5f2006797374d7f111065b03731cf6276da9af6f69d51cd              185 Release
+ 9adb547c39076ccfa7c352a88823b557fcb036eec23bee945524e9165846313d466feb72b4679dc96c9da07a94de0daa0c0920e1dd549c5b11a7887e55319d6b             1421 main/binary-all/Packages
+ 881f1278e83fc358f0a6dfab8aba54b3d2ec17af8208b6cc13e5eef96da20c6fd75bf29c9b7ad7501960af26d4145fe6c8568b65a018c512d0244163cea97dc8             2695 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSubpojwXZbo10jxD4XGeshBjaFIQUCazfKWwAKCRAXGeshBjaF
-IcMrAQCV1L98kUrNhQu1OSouytBgCE5dfZUNM3VGcfL9nvSYAAD/aEDwR1J4wxZL
-MOPURLCEc7wWVER7Ln+Fq3t9EX2kAAc=
-=v6Bg
+iHUEARYKAB0WIQSubpojwXZbo10jxD4XGeshBjaFIQUCazfKeQAKCRAXGeshBjaF
+IYvUAP4+vOBTaKFUwZNWq4cZGQJRGaIRBIXm+fVPZ9cs2qY+IQD/Y+TFhx/lrr7N
+8XNZLh4yd5baI79+gCucwSYKfQ9GZgI=
+=45y0
 -----END PGP SIGNATURE-----

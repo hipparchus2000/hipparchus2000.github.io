@@ -50,19 +50,19 @@ Description: LenaBrowser alpha - LenaOS own browser engine on Linux
  The user chooses whether it is their default browser.
 
 Package: lenaoffice
-Version: 1.05-1
+Version: 1.06-1
 Architecture: all
 Maintainer: LenaOS Team <hipparchus2000@gmail.com>
-Installed-Size: 2204
+Installed-Size: 2219
 Depends: xdg-utils
-Filename: pool/main/l/lenaoffice/lenaoffice_1.05-1_all.deb
-Size: 362984
-MD5sum: 21ba126980f15b91ce212a67a30eefa2
-SHA1: c756c3dac941739c6b02b3f0271a5911f8020a98
-SHA256: abf76214bcd28f5c67ea98a4d573f0a7c77cd6943e0d258f6d3352b6aa5d1974
+Filename: pool/main/l/lenaoffice/lenaoffice_1.06-1_all.deb
+Size: 366064
+MD5sum: 65ee704ba150105283d449da980a0b6f
+SHA1: 4619832abf0b7805ee6d19bddeb042b8878e71ea
+SHA256: f220610aa19ba0cba70db52c2b6b4a7d77330b1e7c5afcea1f1948a5de27f069
 Section: office
 Priority: optional
-Description: LenaOffice office suite beta (v1.05)
+Description: LenaOffice office suite beta (v1.06)
  LenaWord, LenaSheet, LenaSlides, LenaDraw, LenaBase, LenaMath and
  LenaCalc as local single-file web apps. They run in your browser,
  work offline, and keep files on your own machine. ODF by default,
