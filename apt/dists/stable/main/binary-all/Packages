@@ -1,0 +1,37 @@
+Package: docrag
+Version: 1.01-rc1
+Architecture: all
+Maintainer: LenaOS Team
+Depends: python3 (>= 3.11)
+Filename: pool/main/d/docrag/docrag_1.01-rc1_all.deb
+Size: 23038
+MD5sum: a62a939760106439cfbfe5473b22d198
+SHA1: ed5767bff245dadb2480f3154020a3ca5adc1911
+SHA256: 4fe5aa1b94322394897361c97bf456576085145d92b8bbdb8e58c7fd2dcc2d73
+Section: utils
+Priority: optional
+Description: DocRAG - private local document Q&A with citations
+ Ask questions about your own documents; a local model (Ollama or
+ llama.cpp, optional) answers from retrieved passages with citations
+ listed under Sources. Loopback-only UI, no telemetry, no cloud.
+ Run 'docrag setup' after install for first-run model guidance.
+
+Package: lenaoffice
+Version: 1.02-1
+Architecture: all
+Maintainer: LenaOS Team <hipparchus2000@gmail.com>
+Installed-Size: 1993
+Depends: xdg-utils
+Filename: pool/main/l/lenaoffice/lenaoffice_1.02-1_all.deb
+Size: 350032
+MD5sum: d705b3a702bc62fadf63c73f92199d07
+SHA1: bbb655dcaebbff35a6848460120886a2f87b1396
+SHA256: c7c89a1a62e760855980aed4aefe323db0fa2de0d5ebf9ed08a98f1df7a41521
+Section: office
+Priority: optional
+Description: LenaOffice office suite beta (v1.02)
+ LenaWord, LenaSheet, LenaSlides, LenaDraw, LenaBase, LenaMath and
+ LenaCalc as local single-file web apps. They run in your browser,
+ work offline, and keep files on your own machine. ODF by default,
+ OOXML supported. Installed as an Office group in the app menu.
+

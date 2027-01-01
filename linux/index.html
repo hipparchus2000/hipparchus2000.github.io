@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Linux packages (apt) — LenaOS Team</title>
+<meta name="description" content="Add the LenaOS Team apt repository once and get LenaOffice, DocRAG, LenaBase and LenaBrowser updates automatically with apt upgrade.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#1d1d1f;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif}
+a{color:#0066cc;text-decoration:none}a:hover{text-decoration:underline}
+nav{position:sticky;top:0;background:rgba(251,251,253,.9);border-bottom:1px solid rgba(0,0,0,.08)}
+.navin{max-width:1024px;margin:auto;padding:12px 22px;display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center}
+.logo{font-weight:700;font-size:17px;color:#000;background:#fff;border:3px solid #C6781F;border-radius:999px;padding:3px 14px;letter-spacing:-.01em;margin-right:auto;display:inline-flex;align-items:center}
+nav a{color:#1d1d1f;font-size:13px;opacity:.85}
+.wrap{max-width:860px;margin:auto;padding:0 22px 72px}
+.hero{text-align:center;padding:64px 22px 40px}
+h1{font-size:clamp(36px,6vw,60px);letter-spacing:-.025em;margin:0}
+.sub{font-size:20px;color:#6e6e73;max-width:700px;margin:16px auto 0}
+h2{font-size:28px;letter-spacing:-.02em;margin:48px 0 6px}
+pre{background:#1d1d1f;color:#f5f5f7;border-radius:16px;padding:20px;overflow-x:auto;font-size:14px;line-height:1.6}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+table{border-collapse:collapse;width:100%;margin:16px 0}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid rgba(0,0,0,.1)}
+.note{font-size:14px;color:#6e6e73}
+footer{text-align:center;color:#6e6e73;padding:32px 22px;border-top:1px solid rgba(0,0,0,.08)}
+</style></head><body>
+<nav><div class="navin"><span class="logo">LenaOS Team</span>
+<a href="../">Home</a><a href="../appstore/">App Store</a><a href="../join.html">Join</a>
+<a href="https://github.com/hipparchus2000">GitHub</a></div></nav>
+<div class="hero"><h1>Linux packages</h1>
+<p class="sub">Add our apt repository once, and LenaOffice, DocRAG, LenaBase
+and LenaBrowser update automatically with the rest of your system,
+every time you run <code>apt upgrade</code>. Debian, Ubuntu and derivatives.</p></div>
+<div class="wrap">
+
+<h2>1. Add the repository (once)</h2>
+<p>Copy and paste these three commands:</p>
+<pre>sudo install -d -m 0755 /usr/share/keyrings
+curl -fsSL https://hipparchus2000.github.io/apt/lenaos-archive-keyring.gpg \
+  | sudo tee /usr/share/keyrings/lenaos-archive-keyring.gpg &gt; /dev/null
+echo "deb [signed-by=/usr/share/keyrings/lenaos-archive-keyring.gpg] https://hipparchus2000.github.io/apt stable main" \
+  | sudo tee /etc/apt/sources.list.d/lenaos.list</pre>
+<p class="note">The repository is signed. apt verifies every package against
+our key before installing it. Key fingerprint:
+<code>AE6E 9A23 C176 5BA3 5D23 C43E 1719 EB21 0636 8521</code>
+(<a href="../apt/lenaos-archive-keyring.asc">public key</a>).</p>
+
+<h2>2. Install</h2>
+<pre>sudo apt update
+sudo apt install lenaoffice docrag lenabase lenabrowser</pre>
+<p>Install only the ones you want — each package stands alone.</p>
+
+<h2>3. Updates are automatic</h2>
+<p>Nothing else to do. When we publish a new version, your next
+<code>sudo apt update &amp;&amp; sudo apt upgrade</code> — or your
+distribution's automatic updates, if enabled — brings it in with
+everything else.</p>
+
+<h2>Packages</h2>
+<table>
+<tr><th>Package</th><th>What it is</th><th>Version</th></tr>
+<tr><td><code>lenaoffice</code></td><td>Office suite: word processor, spreadsheet, slides, draw, database, maths. ODF default.</td><td>1.02</td></tr>
+<tr><td><code>docrag</code></td><td>Ask questions about your own documents; a local model answers with citations. Private, no cloud.</td><td>1.01-rc1</td></tr>
+<tr><td><code>lenabase</code></td><td>Own-Rust SQL/KV/document database CLI, SQLite import/export. Release candidate.</td><td>0.1.0-rc.1</td></tr>
+<tr><td><code>lenabrowser</code></td><td>Our own browser engine, Linux alpha. Not sandboxed yet — stated plainly.</td><td>0.1.0-alpha.1</td></tr>
+</table>
+
+<h2>Remove</h2>
+<pre>sudo rm /etc/apt/sources.list.d/lenaos.list /usr/share/keyrings/lenaos-archive-keyring.gpg
+sudo apt update</pre>
+
+<p class="note">Repository layout, for the curious:
+<a href="../apt/dists/stable/InRelease">signed Release</a>,
+<a href="../apt/pool/main/">package pool</a>.
+Problems? Report a bug from inside any app, or
+<a href="../join.html">message us</a>.</p>
+</div>
+<footer>LenaOS Team — purpose first, honest labels.</footer>
+</body></html>

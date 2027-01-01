@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: all amd64
+Codename: stable
+Components: main
+Date: Fri, 01 Jan 2027 13:06:18 +0000
+Description: LenaOS Team Linux packages
+Label: LenaOS
+Origin: LenaOS Team
+Suite: stable
+MD5Sum:
+ dc458e035e0ed87879485591927b8627              185 Release
+ bf5fb9fc7f324792d5f49797b77428d4             1421 main/binary-all/Packages
+ 9e8549df16a0ecdee2f2d5085bc1689d              857 main/binary-all/Packages.gz
+ 58eb40074ed842ac36f6b61002262315             2695 main/binary-amd64/Packages
+ d17443d6d727ee3f1f1eb3bfd2da8a9f             1428 main/binary-amd64/Packages.gz
+SHA1:
+ c818198c10a0ec8189a40c627961c294d43d704c              185 Release
+ 66d437a1670926734a2bdefbda9ae51b48b32cc5             1421 main/binary-all/Packages
+ 65c1094599e89b7232ac73bd2af0b847fc624046              857 main/binary-all/Packages.gz
+ d92e60cc7d9dfeb2c44b76f2f5e5d0a0ba58082c             2695 main/binary-amd64/Packages
+ b809ca92c094bdd415dcdffc4d2a5092475bd7b4             1428 main/binary-amd64/Packages.gz
+SHA256:
+ fef6e2c36867bd0b2a1eb89b9b81ee1867896f6956bf004f245ba8038fcc1ae7              185 Release
+ 1d48497c419484b67193506b7ca0fa6267d59b2467bb73865aa37e3e5edbf5c0             1421 main/binary-all/Packages
+ b5abc434963d4c4db139a2e62682dd5fc678386c8fa5d539d77bb547be8be3bb              857 main/binary-all/Packages.gz
+ 3b5c0f174137a8fec40972d16453cb09506d139f8e9073b5222895e849dadbba             2695 main/binary-amd64/Packages
+ f39e22fa50ad96e89bb7c66ab5138974a5ffe95174ad3152437d29fd715bdfaa             1428 main/binary-amd64/Packages.gz
+SHA512:
+ 3aa98fd635bb1a80c08f36fb743f7057bbc116792c3a5682638d63488f088a786e784ab6eb21924ec74251b8bcf60b83f9e09fdf767bff47f956c8c759a5db3f              185 Release
+ 0042f5b40782af34d7837f46914b9216e7684bcadbf9abfce5a4661626a600f6165c18cd5580e4a3e068f6bc40ef33ffb22a02773afc0e664912e402ba2fe81d             1421 main/binary-all/Packages
+ 72c3368c44415552c8ec2a068b914087db61c7c880bbabe746ac3bf4ace86136370dfbb39325e12353b428d4e92b4ea6ebd15d02279cc59ab2bb8ccf9ce68b26              857 main/binary-all/Packages.gz
+ 8fd9b108f42c90195626b1accba3811c4c402cf0ed5b5a47cbc91cc929ac31c75b95dece6ab3fefaaa0c03fa28ac8a4b2669a5c92988efcc2a820a57162257d0             2695 main/binary-amd64/Packages
+ 98d52e0b38e02b3ca4f2c9b20eb60414a0b3237bc7b5080dcbd717527ca2f1f4eb54788746838c8b3de0216cf80475df512e1ea38aa5683d1810c14093e21c2f             1428 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSubpojwXZbo10jxD4XGeshBjaFIQUCazekygAKCRAXGeshBjaF
+IS3pAP4zuYW/edCwedbF83Gls+3h15JTE9MmBsyiESiq2MRRFQEAo0OU45i45WFL
+Yi93UmhOmV54CkLs5r3OjIpnI2zPCgI=
+=p/Mj
+-----END PGP SIGNATURE-----
