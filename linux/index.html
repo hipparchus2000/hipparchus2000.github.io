@@ -1,9 +1,8 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Linux packages (apt) — LenaOS Team</title>
-<meta name="description" content="Add the LenaOS Team apt repository once and get LenaOffice, DocRAG, LenaBase and LenaBrowser updates automatically with apt upgrade.">
-<style>
-*{box-sizing:border-box}
+<meta name="description" content="Add the LenaOS Team apt repository once and get LenaBrowser, LenaOffice, DocRAG, LenaGames, LenaApps and LenaBase updates automatically with apt upgrade.">
+<style>*{box-sizing:border-box}
 body{margin:0;background:#fff;color:#1d1d1f;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif}
 a{color:#0066cc;text-decoration:none}a:hover{text-decoration:underline}
 nav{position:sticky;top:0;background:rgba(251,251,253,.9);border-bottom:1px solid rgba(0,0,0,.08)}
@@ -20,17 +19,15 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
 table{border-collapse:collapse;width:100%;margin:16px 0}
 th,td{text-align:left;padding:10px 12px;border-bottom:1px solid rgba(0,0,0,.1)}
 .note{font-size:14px;color:#6e6e73}
-footer{text-align:center;color:#6e6e73;padding:32px 22px;border-top:1px solid rgba(0,0,0,.08)}
-</style></head><body>
+.warn{background:#fff8ec;border:1px solid #C6781F;border-radius:14px;padding:16px 20px}
+.dl{display:inline-block;background:#C6781F;color:#000;font-weight:600;border-radius:999px;padding:8px 18px}
+footer{text-align:center;color:#6e6e73;padding:32px 22px;border-top:1px solid rgba(0,0,0,.08)}</style></head><body>
 <nav><div class="navin"><span class="logo">LenaOS Team</span>
-<a href="../">Home</a><a href="../appstore/">App Store</a><a href="../join.html">Join</a>
-<a href="https://github.com/hipparchus2000">GitHub</a></div></nav>
-<div class="hero"><h1>Linux packages</h1>
-<p class="sub">Add our apt repository once, and LenaOffice, DocRAG, LenaBase
-and LenaBrowser update automatically with the rest of your system,
-every time you run <code>apt upgrade</code>. Debian, Ubuntu and derivatives.</p></div>
+<a href="../">Home</a><a href="../linux/">Linux</a><a href="../windows/">Windows</a>
+<a href="../mac/">Mac</a><a href="../android/">Android</a><a href="../ios/">iPhone/iPad</a><a href="../appstore/">App Store</a>
+<a href="../join.html">Join</a><a href="https://github.com/hipparchus2000">GitHub</a></div></nav>
+<div class="hero"><h1>Linux packages</h1><p class="sub">Add our apt repository once, and LenaBrowser, LenaOffice, DocRAG, LenaGames and LenaApps update automatically with the rest of your system, every time you run <code>apt upgrade</code>. Debian, Ubuntu and derivatives.</p></div>
 <div class="wrap">
-
 <h2>1. Add the repository (once)</h2>
 <p>Copy and paste these three commands:</p>
 <pre>sudo install -d -m 0755 /usr/share/keyrings
@@ -45,23 +42,35 @@ our key before installing it. Key fingerprint:
 
 <h2>2. Install</h2>
 <pre>sudo apt update
-sudo apt install lenaoffice docrag lenabase lenabrowser</pre>
-<p>Install only the ones you want — each package stands alone.</p>
+sudo apt install lenabrowser lenaoffice docrag lenagames lenaapps lenabase</pre>
+<p>Install only the ones you want — each package stands alone.
+LenaGames and LenaApps appear under <strong>LenaOS Apps</strong> in your
+app menu and open in your browser; they work offline, and favourites,
+scores and settings are kept in your browser's local storage, so they
+survive upgrades.</p>
 
 <h2>3. Updates are automatic</h2>
 <p>Nothing else to do. When we publish a new version, your next
 <code>sudo apt update &amp;&amp; sudo apt upgrade</code> — or your
 distribution's automatic updates, if enabled — brings it in with
-everything else.</p>
+everything else. The LenaGames and LenaApps launchers also check once a
+day whether a newer version exists and tell you if so; offline, they
+say nothing and open as normal.</p>
 
 <h2>Packages</h2>
 <table>
 <tr><th>Package</th><th>What it is</th><th>Version</th></tr>
-<tr><td><code>lenaoffice</code></td><td>Office suite: word processor, spreadsheet, slides, draw, database, maths. ODF default.</td><td>1.02</td></tr>
-<tr><td><code>docrag</code></td><td>Ask questions about your own documents; a local model answers with citations. Private, no cloud.</td><td>1.01-rc1</td></tr>
-<tr><td><code>lenabase</code></td><td>Own-Rust SQL/KV/document database CLI, SQLite import/export. Release candidate.</td><td>0.1.0-rc.1</td></tr>
-<tr><td><code>lenabrowser</code></td><td>Our own browser engine, Linux alpha. Not sandboxed yet — stated plainly.</td><td>0.1.0-alpha.1</td></tr>
+<tr><td><code>lenabrowser</code></td><td>Our own browser engine, Linux alpha. Not sandboxed yet — stated plainly.</td><td>0.1.0-alpha.4</td></tr>
+<tr><td><code>lenaoffice</code></td><td>Office suite: word processor, spreadsheet, slides, draw, database, maths. ODF default.</td><td>1.06-2</td></tr>
+<tr><td><code>docrag</code></td><td>Ask questions about your own documents; a local model answers with citations. Private, no cloud.</td><td>1.01-rc5</td></tr>
+<tr><td><code>lenagames</code></td><td>Twenty games plus the 80s and BSD collections, in the LenaOS Apps menu folder. Offline.</td><td>1.01</td></tr>
+<tr><td><code>lenaapps</code></td><td>LenaAppStore catalogue and the local app set, in the LenaOS Apps menu folder. Offline.</td><td>1.01</td></tr>
+<tr><td><code>lenabase</code></td><td>Own-Rust SQL/KV/document database CLI, SQLite import/export. Release candidate. On Linux this is its own package; on Windows and Mac the LenaBase app is inside LenaOffice.</td><td>0.1.0-rc.1</td></tr>
 </table>
+<p class="note">Five apps — LenaBrowser, LenaOffice, DocRAG, LenaGames
+and LenaApps. On Linux, LenaBase is a sixth, separate package (the
+database command-line tool); on Windows and Mac the LenaBase app is
+inside LenaOffice.</p>
 
 <h2>Remove</h2>
 <pre>sudo rm /etc/apt/sources.list.d/lenaos.list /usr/share/keyrings/lenaos-archive-keyring.gpg

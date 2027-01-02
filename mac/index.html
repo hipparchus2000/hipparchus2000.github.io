@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mac downloads (untested test build) — LenaOS Team</title>
+<meta name="description" content="Download LenaBrowser, LenaOffice, DocRAG, LenaGames and LenaApps for Mac. Untested test build, unsigned, stated plainly.">
+<style>*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#1d1d1f;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif}
+a{color:#0066cc;text-decoration:none}a:hover{text-decoration:underline}
+nav{position:sticky;top:0;background:rgba(251,251,253,.9);border-bottom:1px solid rgba(0,0,0,.08)}
+.navin{max-width:1024px;margin:auto;padding:12px 22px;display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center}
+.logo{font-weight:700;font-size:17px;color:#000;background:#fff;border:3px solid #C6781F;border-radius:999px;padding:3px 14px;letter-spacing:-.01em;margin-right:auto;display:inline-flex;align-items:center}
+nav a{color:#1d1d1f;font-size:13px;opacity:.85}
+.wrap{max-width:860px;margin:auto;padding:0 22px 72px}
+.hero{text-align:center;padding:64px 22px 40px}
+h1{font-size:clamp(36px,6vw,60px);letter-spacing:-.025em;margin:0}
+.sub{font-size:20px;color:#6e6e73;max-width:700px;margin:16px auto 0}
+h2{font-size:28px;letter-spacing:-.02em;margin:48px 0 6px}
+pre{background:#1d1d1f;color:#f5f5f7;border-radius:16px;padding:20px;overflow-x:auto;font-size:14px;line-height:1.6}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+table{border-collapse:collapse;width:100%;margin:16px 0}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid rgba(0,0,0,.1)}
+.note{font-size:14px;color:#6e6e73}
+.warn{background:#fff8ec;border:1px solid #C6781F;border-radius:14px;padding:16px 20px}
+.dl{display:inline-block;background:#C6781F;color:#000;font-weight:600;border-radius:999px;padding:8px 18px}
+footer{text-align:center;color:#6e6e73;padding:32px 22px;border-top:1px solid rgba(0,0,0,.08)}</style></head><body>
+<nav><div class="navin"><span class="logo">LenaOS Team</span>
+<a href="../">Home</a><a href="../linux/">Linux</a><a href="../windows/">Windows</a>
+<a href="../mac/">Mac</a><a href="../android/">Android</a><a href="../ios/">iPhone/iPad</a><a href="../appstore/">App Store</a>
+<a href="../join.html">Join</a><a href="https://github.com/hipparchus2000">GitHub</a></div></nav>
+<div class="hero"><h1>Mac downloads</h1><p class="sub">Five apps for Mac: LenaBrowser, LenaOffice, DocRAG, LenaGames and LenaApps. An untested test build — labelled as such.</p></div>
+<div class="wrap">
+<h2>Download</h2>
+<table>
+<tr><th>App</th><th>What it is</th><th>Version</th><th></th></tr>
+<tr><td><strong>LenaBrowser</strong></td><td>Test build only: no native Mac binary yet — this zip opens a status/update page, it is not a working Mac browser. Stated plainly.</td><td>0.1.0-alpha.4</td><td><a class="dl" href="../downloads/LenaBrowser-0.1.0-alpha.4-mac-TEST-BUILD-no-native-binary.zip">Download</a></td></tr>
+<tr><td><strong>LenaOffice</strong></td><td>Office suite: word processor, spreadsheet, slides, draw, database (LenaBase inside), maths. ODF default.</td><td>1.06</td><td><a class="dl" href="../downloads/LenaOffice-1.06-mac.zip">Download</a></td></tr>
+<tr><td><strong>DocRAG</strong></td><td>Ask questions about your own documents; a local model answers with citations. Private, no cloud.</td><td>0.1.0</td><td><a class="dl" href="../downloads/DocRAG-0.1.0-mac.zip">Download</a></td></tr>
+<tr><td><strong>LenaGames</strong></td><td>Twenty games plus the 80s and BSD collections. Local, offline.</td><td>1.0.0</td><td><a class="dl" href="../downloads/LenaGames-1.0.0-mac.zip">Download</a></td></tr>
+<tr><td><strong>LenaApps</strong></td><td>LenaAppStore catalogue and the local app set. Local, offline.</td><td>1.01</td><td><a class="dl" href="../downloads/LenaApps-1.01-mac.zip">Download</a></td></tr>
+</table>
+<p class="note">Five apps. LenaBase is inside LenaOffice on Mac —
+there is no separate LenaBase download. Each download stands alone;
+install only the ones you want. DocRAG needs Python 3.11 or newer on the machine (not bundled).</p>
+
+<h2>Installing — please read</h2>
+<div class="warn"><p><strong>This is an untested test build.</strong>
+We do not have a Mac in the workshop yet, so these builds have not been
+run on real Mac hardware by us. They may work, they may not — if you try
+one, telling us what happened (from the bug-report link in the app, or
+<a href="../join.html">message us</a>) genuinely helps.</p>
+<p><strong>The builds are not signed or notarised by Apple.</strong>
+macOS Gatekeeper will refuse the first launch with a message that the
+developer cannot be verified. To open it anyway: right-click (or
+Control-click) the app and choose <strong>Open</strong>, then confirm;
+or go to <strong>System Settings &rarr; Privacy &amp; Security</strong>
+and click <strong>Open Anyway</strong>. Only do this for a download you
+got from this page.</p></div>
+<p>Each download is a zip file (no disk image yet). Unzip it and open
+the app inside. It runs locally and works offline.</p>
+<h2>Updates</h2>
+<p>Each app checks once a day, when it starts, whether a newer version
+exists (it reads one small file,
+<a href="../updates.json">updates.json</a>, from this site). If there is
+one, it tells you and offers the download. If you are offline, nothing
+happens and the app opens as normal. Nothing is downloaded or installed
+behind your back, and no information about you is sent — it is a plain
+read of a public file. Your favourites, scores and settings live in the
+app's own local storage on your machine and are kept across updates.</p>
+<p class="note">Problems? Report a bug from inside any app, or
+<a href="../join.html">message us</a>.</p>
+</div>
+<footer>LenaOS Team — purpose first, honest labels.</footer>
+</body></html>

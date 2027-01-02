@@ -1,0 +1,109 @@
+{
+ "apps": {
+  "lenabrowser": {
+   "version": "0.1.0-alpha.4",
+   "windows": {
+    "version": "0.1.0-alpha.4",
+    "download_url": "https://hipparchus2000.github.io/downloads/LenaBrowser-0.1.0-alpha.4-Setup.exe",
+    "sha256": "a19256210c90a11aa81287d378cc8345911c7ce7155265b4bf95030f9238aff5"
+   },
+   "mac": {
+    "version": "0.1.0-alpha.4",
+    "download_url": "https://hipparchus2000.github.io/downloads/LenaBrowser-0.1.0-alpha.4-mac-TEST-BUILD-no-native-binary.zip",
+    "sha256": "4b46d382ec69faa74862f4fba27736fb3dcf09493291edec1829fcbb455db91f"
+   },
+   "android": {
+    "version": "0.01",
+    "versionCode": 1,
+    "download_url": "https://hipparchus2000.github.io/downloads/LenaBrowserShell-0.01.apk",
+    "sha256": "776c6c796b04e9b36a5c8b61ba7a18241500be362eb58ca5504245f391293d52"
+   }
+  },
+  "lenaoffice": {
+   "version": "1.06",
+   "windows": {
+    "version": "1.06",
+    "download_url": "https://hipparchus2000.github.io/downloads/LenaOffice-1.06-Setup.exe",
+    "sha256": "bc602f2ca18dedf7012f83281237587616da3e4f02c6c0a18841edfd3bb99ec5"
+   },
+   "mac": {
+    "version": "1.06",
+    "download_url": "https://hipparchus2000.github.io/downloads/LenaOffice-1.06-mac.zip",
+    "sha256": "1258bb5e1783b41c04066fae84299946bbe6f8d65594ed909222d4296068b40b"
+   },
+   "android": {
+    "version": "1.06",
+    "versionCode": 106,
+    "download_url": "https://hipparchus2000.github.io/downloads/LenaOffice-1.06.apk",
+    "sha256": "9364b8f431a734e8e328e1737623cda042cb6352f6a9ef5ce9121931786c4ac3"
+   }
+  },
+  "docrag": {
+   "version": "0.1.0",
+   "windows": {
+    "version": "0.1.0",
+    "download_url": "https://hipparchus2000.github.io/downloads/DocRAG-0.1.0-Setup.exe",
+    "sha256": "52ac86c0639efaf2272231471679f0c5a4929e992a7551d2a47378457ef9fc1b"
+   },
+   "mac": {
+    "version": "0.1.0",
+    "download_url": "https://hipparchus2000.github.io/downloads/DocRAG-0.1.0-mac.zip",
+    "sha256": "02a390ded9867b383ec23c52664c9d345d82f2591045595798954e28851496c6"
+   },
+   "android": {
+    "version": "1.00",
+    "versionCode": 100,
+    "download_url": "https://hipparchus2000.github.io/downloads/DocRAG-1.00.apk",
+    "sha256": "609711d6b9ed0098027ef678e288768269195ce08ff7dfd8fe8d871382e3b378"
+   }
+  },
+  "lenagames": {
+   "version": "1.0.0",
+   "windows": {
+    "version": "1.0.0",
+    "download_url": "https://hipparchus2000.github.io/downloads/LenaGames-1.0.0-Setup.exe",
+    "sha256": "71f62f4ce68a4380d95a68eba2a13096abd86ee26166e4ce21452fd776e6ca4d"
+   },
+   "mac": {
+    "version": "1.0.0",
+    "download_url": "https://hipparchus2000.github.io/downloads/LenaGames-1.0.0-mac.zip",
+    "sha256": "aa802887efc3b8dd47890e5cd66f21f1ef83613b65365a266655a36c25350b82"
+   },
+   "android": {
+    "version": "1.00",
+    "versionCode": 100,
+    "download_url": "https://hipparchus2000.github.io/downloads/LenaGames-1.00.apk",
+    "sha256": "e345bcb817197780af521c8ee014595c68ebe26a0722708fd73a6bc8c0af21e2"
+   },
+   "linux": {
+    "version": "1.01",
+    "download_url": "https://hipparchus2000.github.io/apt/pool/main/l/lenagames/lenagames_1.01_all.deb",
+    "sha256": "94766adff3c6dd35da8026e4d818a70673c164c5ff37356b4c94181a57e14db4"
+   }
+  },
+  "lenaapps": {
+   "version": "1.01",
+   "windows": {
+    "version": "1.01",
+    "download_url": "https://hipparchus2000.github.io/downloads/LenaApps-1.01-Setup.exe",
+    "sha256": "6503e976ccb36ac811184d239063fba4467eb9f5e28710842d4af02a514daf64"
+   },
+   "mac": {
+    "version": "1.01",
+    "download_url": "https://hipparchus2000.github.io/downloads/LenaApps-1.01-mac.zip",
+    "sha256": "e9ce44e7e15481f3135bb4d5da7a61c26dcf837af1e98818689d1f9ad3b7f192"
+   },
+   "android": {
+    "version": "1.00",
+    "versionCode": 100,
+    "download_url": "https://hipparchus2000.github.io/downloads/LenaApps-1.00.apk",
+    "sha256": "34584ab6b3b7196e46ab375c7431343bc5877c8d0240e22c61863e68adb78fa5"
+   },
+   "linux": {
+    "version": "1.01",
+    "download_url": "https://hipparchus2000.github.io/apt/pool/main/l/lenaapps/lenaapps_1.01_all.deb",
+    "sha256": "ab5e96c8892d76a30e7ba502bc9b97a11a82a020897c448ec20105ebf4551cd5"
+   }
+  }
+ }
+}

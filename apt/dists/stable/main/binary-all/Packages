@@ -16,6 +16,46 @@ Description: DocRAG - private local document Q&A with citations
  listed under Sources. Loopback-only UI, no telemetry, no cloud.
  Run 'docrag setup' after install for first-run model guidance.
 
+Package: lenaapps
+Version: 1.01
+Architecture: all
+Maintainer: LenaOS Team <hipparchus2000@gmail.com>
+Installed-Size: 8036
+Depends: xdg-utils, curl
+Filename: pool/main/l/lenaapps/lenaapps_1.01_all.deb
+Size: 1275408
+MD5sum: c582748d1cfd0d2c5533480b199633f4
+SHA1: fdd000669dc043445c1224e4dec6287bd4ea45db
+SHA256: ab5e96c8892d76a30e7ba502bc9b97a11a82a020897c448ec20105ebf4551cd5
+Section: utils
+Priority: optional
+Homepage: https://hipparchus2000.github.io/linux/
+Description: LenaApps - app store and local apps, offline
+ LenaAppStore plus the local app set as single-file web apps. They run
+ in your browser, work offline, and keep favourites and data in browser
+ local storage, preserved across upgrades. Installed under LenaOS Apps
+ in the app menu.
+
+Package: lenagames
+Version: 1.01
+Architecture: all
+Maintainer: LenaOS Team <hipparchus2000@gmail.com>
+Installed-Size: 3256
+Depends: xdg-utils, curl
+Filename: pool/main/l/lenagames/lenagames_1.01_all.deb
+Size: 629794
+MD5sum: e2bfb8be35fa61b2645e281a84ce15f5
+SHA1: 7317a8100ba98bdb1f0179044aea5d0025a1fb15
+SHA256: 94766adff3c6dd35da8026e4d818a70673c164c5ff37356b4c94181a57e14db4
+Section: games
+Priority: optional
+Homepage: https://hipparchus2000.github.io/linux/
+Description: LenaGames - local browser games, offline
+ Twenty games plus the 80s and BSD collections as local single-file web
+ apps. They run in your browser, work offline, and keep scores and
+ favourites in browser local storage, preserved across upgrades.
+ Installed under LenaOS Apps in the app menu.
+
 Package: lenaoffice
 Version: 1.06-2
 Architecture: all
